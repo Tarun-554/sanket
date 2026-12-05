@@ -1,0 +1,303 @@
+{
+ "reference_url": "https://islrtc.nic.in/",
+ "signs": [
+  {
+   "id": "letter_a",
+   "label": "A",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_b",
+   "label": "B",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_c",
+   "label": "C",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_d",
+   "label": "D",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_e",
+   "label": "E",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_f",
+   "label": "F",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_g",
+   "label": "G",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_h",
+   "label": "H",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_i",
+   "label": "I",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_j",
+   "label": "J",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_k",
+   "label": "K",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_l",
+   "label": "L",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_m",
+   "label": "M",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_n",
+   "label": "N",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_o",
+   "label": "O",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_p",
+   "label": "P",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_q",
+   "label": "Q",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_r",
+   "label": "R",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_s",
+   "label": "S",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_t",
+   "label": "T",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_u",
+   "label": "U",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_v",
+   "label": "V",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_w",
+   "label": "W",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_x",
+   "label": "X",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_y",
+   "label": "Y",
+   "category": "alphabet"
+  },
+  {
+   "id": "letter_z",
+   "label": "Z",
+   "category": "alphabet"
+  },
+  {
+   "id": "number_1",
+   "label": "1",
+   "hindi": "एक",
+   "category": "number"
+  },
+  {
+   "id": "number_2",
+   "label": "2",
+   "hindi": "दो",
+   "category": "number"
+  },
+  {
+   "id": "number_3",
+   "label": "3",
+   "hindi": "तीन",
+   "category": "number"
+  },
+  {
+   "id": "number_4",
+   "label": "4",
+   "hindi": "चार",
+   "category": "number"
+  },
+  {
+   "id": "number_5",
+   "label": "5",
+   "hindi": "पाँच",
+   "category": "number"
+  },
+  {
+   "id": "number_6",
+   "label": "6",
+   "hindi": "छह",
+   "category": "number"
+  },
+  {
+   "id": "number_7",
+   "label": "7",
+   "hindi": "सात",
+   "category": "number"
+  },
+  {
+   "id": "number_8",
+   "label": "8",
+   "hindi": "आठ",
+   "category": "number"
+  },
+  {
+   "id": "number_9",
+   "label": "9",
+   "hindi": "नौ",
+   "category": "number"
+  },
+  {
+   "id": "number_10",
+   "label": "10",
+   "hindi": "दस",
+   "category": "number"
+  },
+  {
+   "id": "word_hello",
+   "label": "Hello",
+   "hindi": "नमस्ते",
+   "category": "word"
+  },
+  {
+   "id": "word_thank_you",
+   "label": "Thank you",
+   "hindi": "धन्यवाद",
+   "category": "word"
+  },
+  {
+   "id": "word_sorry",
+   "label": "Sorry",
+   "hindi": "माफ़ कीजिए",
+   "category": "word"
+  },
+  {
+   "id": "word_please",
+   "label": "Please",
+   "hindi": "कृपया",
+   "category": "word"
+  },
+  {
+   "id": "word_yes",
+   "label": "Yes",
+   "hindi": "हाँ",
+   "category": "word"
+  },
+  {
+   "id": "word_no",
+   "label": "No",
+   "hindi": "नहीं",
+   "category": "word"
+  },
+  {
+   "id": "word_good",
+   "label": "Good",
+   "hindi": "अच्छा",
+   "category": "word"
+  },
+  {
+   "id": "word_help",
+   "label": "Help",
+   "hindi": "मदद",
+   "category": "word"
+  },
+  {
+   "id": "word_water",
+   "label": "Water",
+   "hindi": "पानी",
+   "category": "word"
+  },
+  {
+   "id": "word_food",
+   "label": "Food",
+   "hindi": "खाना",
+   "category": "word"
+  },
+  {
+   "id": "word_friend",
+   "label": "Friend",
+   "hindi": "दोस्त",
+   "category": "word"
+  },
+  {
+   "id": "word_family",
+   "label": "Family",
+   "hindi": "परिवार",
+   "category": "word"
+  },
+  {
+   "id": "word_teacher",
+   "label": "Teacher",
+   "hindi": "शिक्षक",
+   "category": "word"
+  },
+  {
+   "id": "word_name",
+   "label": "Name",
+   "hindi": "नाम",
+   "category": "word"
+  },
+  {
+   "id": "word_home",
+   "label": "Home",
+   "hindi": "घर",
+   "category": "word"
+  },
+  {
+   "id": "word_school",
+   "label": "School",
+   "hindi": "विद्यालय",
+   "category": "word"
+  },
+  {
+   "id": "word_doctor",
+   "label": "Doctor",
+   "hindi": "डॉक्टर",
+   "category": "word"
+  },
+  {
+   "id": "word_happy",
+   "label": "Happy",
+   "hindi": "ख़ुश",
+   "category": "word"
+  }
+ ]
+}

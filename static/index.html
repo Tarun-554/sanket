@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sanket: learn Indian Sign Language</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤟</text></svg>">
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="logo">🤟</span><div><h1>Sanket <span class="dev">संकेत</span></h1><p>Learn Indian Sign Language with your webcam and a Claude coach</p></div></div>
+    <nav>
+      <button class="tab" data-mode="learn">Learn</button>
+      <button class="tab" data-mode="play">Play</button>
+      <button class="tab" data-mode="record">Record signs</button>
+    </nav>
+    <div class="settings">
+      <label>Coach language
+        <select id="lang"><option value="en">English</option><option value="hi">हिन्दी</option><option value="hinglish">Hinglish</option></select>
+      </label>
+      <label class="check"><input type="checkbox" id="left-handed"> I sign left-handed</label>
+    </div>
+  </header>
+  <p id="demo-banner" class="banner" hidden>Demo mode: hand tracking and the game work fully, but the coach gives example answers instead of asking Claude.</p>
+
+  <main>
+    <section class="stage">
+      <div class="cam">
+        <video id="video" playsinline muted></video>
+        <canvas id="overlay"></canvas>
+        <div id="burst"></div>
+        <div class="cam-empty"><button id="start-camera" class="primary big">Start camera</button><p id="cam-status"></p></div>
+      </div>
+      <div class="meter"><div id="meter-fill"></div></div>
+      <div class="meter-row"><span id="meter-label">0% match</span><span id="hand-count"></span></div>
+      <p id="sim-help" class="banner" hidden></p>
+      <p class="privacy">Hand tracking runs on your device. A photo is sent to Claude only when you press <b>Ask the coach</b>.</p>
+    </section>
+
+    <section class="side">
+      <div id="panel-learn" class="panel">
+        <div class="chips">
+          <button class="chip active" data-cat="alphabet">Alphabet</button>
+          <button class="chip" data-cat="number">Numbers</button>
+          <button class="chip" data-cat="word">Words</button>
+        </div>
+        <div id="sign-grid"></div>
+        <div id="learn-card" class="card"></div>
+      </div>
+
+      <div id="panel-record" class="panel" hidden>
+        <h2>Record your reference signs</h2>
+        <p class="muted">Sanket learns each sign from you (or your teacher). Watch the official <a href="https://islrtc.nic.in/" target="_blank" rel="noopener">ISLRTC</a> video for a sign, then press Record and hold it for a few seconds while moving slightly, so Sanket sees small variations. Recordings stay in this browser.</p>
+        <div class="row">
+          <select id="record-sign"></select>
+          <button id="record-btn" class="primary">● Record</button>
+        </div>
+        <p id="record-status" class="status"></p>
+        <div id="record-preview"></div>
+        <p id="record-guess" class="muted"></p>
+        <h3 id="record-count"></h3>
+        <ul id="record-list"></ul>
+        <details>
+          <summary>Share recordings with a class</summary>
+          <p class="muted">A teacher can record once and share the file; students import it. The file holds hand-position numbers, and pictures only if you tick the box.</p>
+          <div class="row">
+            <button id="export-btn">Export sign pack</button>
+            <label class="check"><input type="checkbox" id="export-pictures"> include pictures</label>
+            <label class="file">Import sign pack<input type="file" id="import-file" accept="application/json,.json"></label>
+          </div>
+        </details>
+      </div>
+
+      <div id="panel-play" class="panel" hidden>
+        <div id="play-intro">
+          <h2>Sign Sprint</h2>
+          <p>A sign appears. Make it and hold it until the ring fills. You have 60 seconds. Faster answers score more, and a streak multiplies your points up to ×2.</p>
+          <p class="muted" id="play-ready"></p>
+          <label class="check"><input type="checkbox" id="show-hints" checked> Show my reference picture as a hint</label>
+          <button id="play-btn" class="primary big">Start</button>
+        </div>
+        <div id="play-live" hidden>
+          <div class="hud"><div><small>Score</small><b id="score">0</b></div><div><small>Streak</small><b id="streak">0</b></div><div><small>Time</small><b id="timer">60</b></div></div>
+          <div class="target-box">
+            <div id="hold-ring"><div class="target-text"><span id="target"></span><small id="target-hindi"></small></div></div>
+            <img id="target-ref" alt="Hint" hidden>
+          </div>
+          <button id="skip-btn">Skip</button>
+          <p class="muted small">A sign counts when it's Sanket's best guess and at least <span id="threshold"></span>% similar to your recording.</p>
+        </div>
+        <div id="play-results" hidden>
+          <h2>Time's up!</h2>
+          <div class="hud"><div><small>Score</small><b id="final-score"></b></div><div><small>Best streak</small><b id="final-streak"></b></div><div><small>Your best</small><b id="final-best"></b></div></div>
+          <table><thead><tr><th>Sign</th><th>Right</th><th>Avg time</th></tr></thead><tbody id="results-table"></tbody></table>
+          <div class="row"><button id="plan-btn" class="primary">Get my practice plan (Claude)</button><button id="again-btn">Play again</button></div>
+          <div id="plan-out"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="toast" hidden></div>
+  <footer>Sanket is a practice tool, not a replacement for a Deaf ISL teacher. Signs vary between regions; check the official <a href="https://islrtc.nic.in/" target="_blank" rel="noopener">ISLRTC</a> resources.</footer>
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>

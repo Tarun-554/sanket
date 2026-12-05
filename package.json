@@ -1,0 +1,7 @@
+{
+  "name": "sanket",
+  "private": true,
+  "type": "module",
+  "description": "Browser logic tests for Sanket (no dependencies needed)",
+  "scripts": { "test": "node --test tests/js/*.test.mjs" }
+}
