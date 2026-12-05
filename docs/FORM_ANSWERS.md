@@ -2,6 +2,9 @@
 
 These are drafts. Rewrite them in your own words, especially "How did you build it?", because it should describe what you actually did.
 
+**Your name / Your email / Your school**
+Fill in yourself (the school is a dropdown; pick "My school isn't listed" if yours isn't there).
+
 **Title**
 Sanket: learn Indian Sign Language with your webcam and a Claude coach
 
@@ -17,5 +20,14 @@ Claude Code, Claude API
 **Repo link**
 https://github.com/Tarun-554/sanket
 
-**Photos or video (optional)**
+**Names of any other students you built this with (optional)**
+Leave blank if you built it alone.
+
+**Photos or video (optional, links)**
 A 60 second screen recording works best: record five signs, show the meter going green in Learn mode, make one sign slightly wrong and press "Ask the coach", then play a round of Sign Sprint and show the practice plan. The screenshots in `docs/screenshots/` were taken in simulator mode, with no camera, so a recording with your real webcam is much better.
+
+**What other Claude features have you used, beyond this build? (optional)**
+Tick only the ones you've really used, for example Projects or Voice mode.
+
+**Any product or usability suggestions for Anthropic?** (required, "N/A" is allowed)
+Draft: "It would help if Claude could see a live webcam stream during development, not just still frames, so testing a vision app like this didn't need a simulator. A quick way to measure accuracy with real users would also help student projects."
